@@ -1,0 +1,185 @@
+body {
+    background: #291EBD;
+}
+
+main {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    height: 100px;
+    width: 100%;
+    background: #59779B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 20px;
+}
+
+a{
+    font-size: 30px;
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    /*font-size: 25px;*/
+    text-decoration: underline;
+}
+
+li {
+    display: inline;
+}
+
+.kartinka {
+    display: flex;
+    justify-content: center;
+}
+
+.img1 {
+    height: 100px;
+}
+
+.img2 {
+    width: 70%;
+}
+
+.MainDiv{
+    padding: 12px;
+    width: 80%;
+    background-color: cornflowerblue;
+}
+
+.MainDiv1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.MainDiv2 {
+    display: flex;
+    justify-content: center;
+}
+
+.MainImg {
+    width: 40%;
+}
+
+h1 {
+    width: 40%;
+}
+
+p {
+    font-size: 35px;
+}
+
+.my-input{
+    margin: 1.5em;
+    padding: 1em;
+    border-color: black;
+    color: black;
+}
+
+.btn {
+    padding: 1em;
+    margin: 1.5em;
+    color: black;
+    background: white;
+    border-color: black;
+}
+
+.Vhod {
+    width: 30%;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    margin: 1.5em;
+    padding: 1em;
+}
+
+.menu_item {
+    margin-right: 1em;
+    display: flex;
+}
+
+.menu_small_icon {
+    display: none;
+}
+
+.menu-small {
+    display: none;
+    height: 2em;
+}
+
+.menu_small_item {
+    display: none;
+}
+
+.stick {
+    width: 80%;
+    height: 5px;
+    background: black;
+}
+
+.inner {
+    padding: 1em 0 0 0;
+    width: 60%;
+    height: auto;
+}
+
+@media(max-width: 1242px){
+    .menu {
+        display: none;
+    }
+
+    .menu-small {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+        padding: 0;
+        position: absolute;
+        background: white;
+        transform: translateX(-100%);
+    }
+
+    .menu_small_item {
+        height: 2em;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .menu_small_item:first-child {
+        padding-top: calc(50px + 2em);
+    }
+
+    .menu_small_icon {
+        position: absolute;
+        top: 1em;
+        left: 1em;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        z-index: 1;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .inner {
+        padding-top: calc(50px + 2em);
+    }
+
+    .inner p {
+        margin: 0
+    }
+}
